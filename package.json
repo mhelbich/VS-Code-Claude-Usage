@@ -170,7 +170,7 @@
     "@vscode/test-cli": "^0.0.15",
     "@vscode/test-electron": "^3.1.0",
     "@vscode/vsce": "^4.1.1",
-    "chart.js": "^4.6.1",
+    "chart.js": "^4.6.2",
     "typescript": "^5.9.3"
   }
 }
